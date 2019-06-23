@@ -92,6 +92,9 @@ You can get a maximum of <strong>2 points in this section</strong>
 ---
 
 :pencil2: *Write here your description*
+web api is a part of this site: https://valttari.wanhatapiola.fi/help
+It is used in an experimental android application to receive farming related notification generated for example a pest danger or crops getting ripe. Warnings are created on daily basis if cumlated temperature for warnings is met. It can be used with any other application, provided that user has first created account to site and defined coordinates of the farm. Warnings are fixed and user has no ability to create new ones, only suggest those for administration. The api provides a way to relax and follow up things on farm only when needed. api provides a wakeup in case checking is done on daily basis, which is possible in android build in cron-capabilities. 
+If the farmer does not react to message it is resent with next call. So there are messages that need actions. There are also messages that do not need to be acted on, and those will not be resent. 
 
 ## Main concepts and relations
 ---
@@ -140,7 +143,7 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 
 :pencil2: *Write here your text and draw the diagram*
-
+API permits the user fetch early warnings generated and update generated message status as received and reacted. Api also permits user to check connection when in doubt. For these purposes there is an overall system used through dynamic wep pages. System keeps up list of users. User can sign in or create an account. User can create one farm and give it coordinates. Those coordinates are then used to select three closest weather stations. Weather stations are used to calculate daily accumulated temperature for the farm. The calculation can be considered an estimate rather than an accurate measurement. Administrator has added some known messages/conditions with associated accumulated temperature values and if message is important enough to be reacted. User can order messages. System generates messages to the user when accumulated temperature for the farm reaches or goes over the limit assigned to message. 
 
 
 ## API uses
@@ -181,7 +184,9 @@ In this section you can get a maximum of <strong>2 points</strong>
 
 
 :pencil2: *Write here your text*
+Obvious users are farmers who need to get early warning on conditions on farm to start workin on the conditions or preparing for conditions, like harvesting or pest and disease controll
 
+Service suppliers and crops buyers can use this early waring system  offering servicers to their client farmers on certain areas. They can set up a fake farm on some general coorinates and get warnings that can be generalised to the area.
 
 
 ## Related work
@@ -224,7 +229,7 @@ You can get a maximum of <strong>2.5 points</strong> in this secton:
 
 
 :pencil2: *Write here your text*
-
+TBD. very hard to find similar. 
 
 
 ## Resources allocation
