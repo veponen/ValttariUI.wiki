@@ -1,0 +1,10 @@
+@startuml
+
+Puutarha "1" *-- "many" Puutarhan_olosuhdemittaus : contains
+Mittaus "1" *-- "many" Puutarhan_olosuhdemittaus : contains
+olosuhde "1" *-- "many Mittaus
+Class03 o-- Class04 : aggregation
+
+Class05 --> "1" Class06
+
+@enduml
