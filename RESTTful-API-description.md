@@ -144,7 +144,7 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 :pencil2: *Write here your text and draw the diagram*
 API permits the user fetch early warnings generated and update generated message status as received and reacted. Api also permits user to check connection when in doubt. For these purposes there is an overall system used through dynamic wep pages. System keeps up list of users. User can sign in or create an account. User can create one farm and give it coordinates. Those coordinates are then used to select three closest weather stations. Weather stations are used to calculate daily accumulated temperature for the farm. The calculation can be considered an estimate rather than an accurate measurement. Administrator has added some known messages/conditions with associated accumulated temperature values and if message is important enough to be reacted. User can order messages. System generates messages to the user when accumulated temperature for the farm reaches or goes over the limit assigned to message. 
-![alternative text](http://www.plantuml.com/plantuml/proxy?src=https://raw.github.com/plantuml/plantuml-server/master/src/main/webapp/resource/test2diagrams.txt)
+![diagram placeholder](http://www.plantuml.com/plantuml/proxy?src=https://raw.githubusercontent.com/wiki/veponen/ValttariUI/uploads/diagram_1.txt)
 
 ## API uses
 ---
